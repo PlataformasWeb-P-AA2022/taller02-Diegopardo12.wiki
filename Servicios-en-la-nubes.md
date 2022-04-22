@@ -32,8 +32,10 @@ RedHat brinda opciones de IaaS, PaaS y SaaS que puede combinar para formar un en
 
 Los productos de Red Hat Cloud Infrastructure incluyen: Red Hat OpenStack Platform, Red Hat Virtualization, Red Hat Satellite, Red Hat Ceph Storage y Red Hat OpenShift, plataformas de orquestación de contenedores.
 
+### Conclusiones sobre RedHat
 
 Red Hat Marketplace facilita la compra y administración de software empresarial mediante la implementación automática de sistemas de software certificados en todos los clústeres de Red Hat OpenShift.
+
 Algunas de las características y ventajas que ofrecen este servicio son la compatibilidad con las cargas de trabajo propias de la nube, elección de un modelo de implementación, herramientas para desarrolladores, el Edge computing con red OpenShift, mayor seguridad de las aplicaciones y la gestión de varios clústeres.
 
 
