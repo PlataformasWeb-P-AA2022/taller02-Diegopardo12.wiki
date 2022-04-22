@@ -1,4 +1,4 @@
-INFOGRAFIA SOBRE EL TEMA: https://www.canva.com/design/DAE-pHca57U/8XGb2ll5i_VaGOzaZT2GaQ/watch?utm_content=DAE-pHca57U&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink
+INFOGRAFIA SOBRE EL TEMA: https://www.canva.com/design/DAE-pHca57U/73eeVVPhOfVYjAe3vN1ZrQ/view?utm_content=DAE-pHca57U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
 # Servicios en la nube.
 Cuando se habla sobre el tema de informática en la nube existen algunas empresas las cuales son el top dentro de aquellas que ofrecen este servicio, en esta ocasión hablaremos sobre Amazon y Redhat, explicando ciertas características de sus servicios, los tipos y algunas ideas principales con respecto a lo antes mencionado.
 
