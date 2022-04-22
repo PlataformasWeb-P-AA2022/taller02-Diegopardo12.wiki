@@ -1,3 +1,4 @@
+
 # Servicios en la nube.
 Cuando se habla sobre el tema de informática en la nube existen algunas empresas las cuales son el top dentro de aquellas que ofrecen este servicio, en esta ocasión hablaremos sobre Amazon y Redhat, explicando ciertas características de sus servicios, los tipos y algunas ideas principales con respecto a lo antes mencionado.
 
