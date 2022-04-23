@@ -1,6 +1,10 @@
-Grupo 3
-Integrantes: Diego Pardo, Erick Cuenca
-INFOGRAFIA SOBRE EL TEMA: https://www.canva.com/design/DAE-pHca57U/73eeVVPhOfVYjAe3vN1ZrQ/view?utm_content=DAE-pHca57U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+*Grupo 3*
+
+*Integrantes:*
+> * Diego Pardo 
+> * Erick Cuenca
+
+*INFOGRAFIA SOBRE EL TEMA:* [Infografia](https://www.canva.com/design/DAE-pHca57U/73eeVVPhOfVYjAe3vN1ZrQ/view?utm_content=DAE-pHca57U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 
 # Servicios en la nubes
