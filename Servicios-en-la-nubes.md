@@ -1,4 +1,8 @@
+Grupo 3
+Integrantes: Diego Pardo, Erick Cuenca
 INFOGRAFIA SOBRE EL TEMA: https://www.canva.com/design/DAE-pHca57U/73eeVVPhOfVYjAe3vN1ZrQ/view?utm_content=DAE-pHca57U&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
+
+
 # Servicios en la nubes
 Cuando se habla sobre el tema de informática en la nube existen algunas empresas las Cuales son el top dentro de aquellas que ofrecen este servicio, en esta ocasión hablaremos sobre Amazon y Redhat, explicando ciertas características de sus servicios, los tipos y algunas ideas principales con respecto a lo antes mencionado.
 
@@ -42,14 +46,13 @@ Los productos de Red Hat Cloud Infrastructure incluyen: Red Hat OpenStack Platfo
 
 > Algunas de las características y ventajas que ofrecen este servicio son la compatibilidad con las cargas de trabajo propias de la nube, elección de un modelo de implementación, herramientas para desarrolladores, el Edge computing con red OpenShift, mayor seguridad de las aplicaciones y la gestión de varios clústeres.
 
-## **Referencias**
-Amazon. (s.f.). Amazon. Obtenido de Amazon: https://aws.amazon.com/es/what-is-cloud-computing/
+## Referencias
 
+* Amazon. (s.f.). Amazon. Obtenido de Amazon: [Amazon](https://aws.amazon.com/es/what-is-cloud-computing/)
 
-AWS. (s.f.). amazon. Obtenido de amazon: https://aws.amazon.com/es/types-of-cloud-computing/
+* AWS. (s.f.). amazon. Obtenido de amazon: [AWS](https://aws.amazon.com/es/types-of-cloud-computing/)
 
-
-Red Hat. (22 de Julio de 2021). Red Hat. Obtenido de Red Hat: https://www.redhat.com/es/technologies/cloud-computing/openshift
+* Red Hat. (22 de Julio de 2021). Red Hat. Obtenido de Red Hat: [Red Hat](https://www.redhat.com/es/technologies/cloud-computing/openshift)
 
 
 	
